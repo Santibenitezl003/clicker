@@ -29,21 +29,27 @@ h1 {
 }
 
 button {
+  --button-color: #0f172a;
   border: 0;
   border-radius: 999px;
   padding: 0.9rem 1.4rem;
   font: inherit;
   font-weight: 700;
   color: #f8fafc;
-  background: #0f172a;
+  background: var(--button-color);
   cursor: pointer;
+  transition: filter 160ms ease, transform 160ms ease, box-shadow 160ms ease;
 }
 
 button:hover {
-  background: #1e293b;
+  background: var(--button-color);
+  filter: brightness(1.08);
+  transform: translateY(-1px);
 }
 
 button:focus-visible {
   outline: 3px solid #38bdf8;
   outline-offset: 3px;
+  background: var(--button-color);
+  box-shadow: 0 0 0 6px rgba(56, 189, 248, 0.18);
 }
